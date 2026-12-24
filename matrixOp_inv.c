@@ -1,4 +1,4 @@
-#include"MatrixOp.h"
+#include"matrixOp.h"
 #include<stdlib.h>
 float det2X2(float* matrix)
 {
